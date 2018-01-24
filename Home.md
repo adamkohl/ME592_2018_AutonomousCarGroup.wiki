@@ -1,7 +1,3 @@
-**This page is dedicated to assignment 2**
+Welcome to the ME592_2018_AutonomousCarGroup
 
-Bugs/Issues: 
-
-
-Notes: 
  
