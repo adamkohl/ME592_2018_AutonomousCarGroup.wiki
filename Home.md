@@ -1,3 +1,7 @@
-Welcome to the ME592_2018_AutonomousCarGroup wiki!
+**This page is dedicated to assignment 2**
 
-Homework 1 Issues 
+Bugs/Issues: 
+
+
+Notes: 
+ 
